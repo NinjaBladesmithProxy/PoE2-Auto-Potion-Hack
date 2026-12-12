@@ -1,8 +1,8 @@
-# PoE2 Auto Potion Hack
+# Path of Exile 2 Auto Potion Hack
 
 Download: soon
 
-Auto potion hack for PoE2 with life, mana and utility thresholds.
+Auto potion hack for Path of Exile 2 with life, mana and utility thresholds.
 
 | Setting | Default |
 | --- | --- |
